@@ -1,6 +1,6 @@
 # 作业三：工程心理学学习智能体（README 模板）
 
-> 公开链接（GitHub Pages，加分项）：https://bnu-engpsy-fall26.github.io/仓库名/
+> 公开链接（GitHub Pages，加分项）：https://ellysia926.github.io/hw3/
 > 项目码：DKJNC9（公开）。下载密钥不要写在这里。
 
 ## 1. 定义（DEFINE）
